@@ -1,5 +1,7 @@
 # costfall
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 **Cost analysis and optimization tool. Track, analyze, and optimize infrastructure costs.**
 
 ## 描述
@@ -16,7 +18,7 @@ costfall 通过多维度成本分析，帮助团队理解和优化基础设施�
 ## 安装
 
 ```bash
-pip install costfall
+pip install "git+https://github.com/zkzWilliamzhou/costfall.git"
 ```
 
 ## 使用
